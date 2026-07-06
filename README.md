@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/MercyJack804/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/MercyJack804/LeetCode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/MercyJack804/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/MercyJack804/LeetCode/tree/master/0217-contains-duplicate) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/MercyJack804/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/MercyJack804/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1288-remove-covered-intervals](https://github.com/MercyJack804/LeetCode/tree/master/1288-remove-covered-intervals) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/MercyJack804/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/MercyJack804/LeetCode/tree/master/0217-contains-duplicate) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/MercyJack804/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/MercyJack804/LeetCode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/MercyJack804/LeetCode/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/MercyJack804/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/MercyJack804/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/MercyJack804/LeetCode/tree/master/0217-contains-duplicate) |
 | [1288-remove-covered-intervals](https://github.com/MercyJack804/LeetCode/tree/master/1288-remove-covered-intervals) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/MercyJack804/LeetCode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 ## Binary Search
