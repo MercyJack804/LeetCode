@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/MercyJack804/LeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/MercyJack804/LeetCode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/MercyJack804/LeetCode/tree/master/0414-third-maximum-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MercyJack804/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/MercyJack804/LeetCode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MercyJack804/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/MercyJack804/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/MercyJack804/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MercyJack804/LeetCode/tree/master/0217-contains-duplicate) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MercyJack804/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/MercyJack804/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/MercyJack804/LeetCode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3312-sorted-gcd-pair-queries](https://github.com/MercyJack804/LeetCode/tree/master/3312-sorted-gcd-pair-queries) |
