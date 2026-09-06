@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0115-distinct-subsequences](https://github.com/MercyJack804/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0486-predict-the-winner](https://github.com/MercyJack804/LeetCode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/MercyJack804/LeetCode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/MercyJack804/LeetCode/tree/master/1140-stone-game-ii) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MercyJack804/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0115-distinct-subsequences](https://github.com/MercyJack804/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0151-reverse-words-in-a-string](https://github.com/MercyJack804/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/MercyJack804/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0709-to-lower-case](https://github.com/MercyJack804/LeetCode/tree/master/0709-to-lower-case) |
